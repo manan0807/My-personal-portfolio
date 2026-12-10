@@ -255,3 +255,8 @@
   .skill-groups { grid-template-columns:1fr; }
   .contact-layout { grid-template-columns:1fr; gap:26px; }
 }
+
+
+/* Authentic PaisaIQ dashboard screenshot */
+.paisa-visual { height:auto; aspect-ratio: 700 / 316; background:#0b1017; }
+.paisa-visual img { display:block; width:100%; height:100%; object-fit:cover; }
